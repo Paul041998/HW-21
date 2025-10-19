@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthdate</title>
+    <link
+      rel="stylesheet"
+      href="./node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="src/styles/style.scss" />
+  </head>
+  <body>
+    <div
+      class="container d-flex flex-column align-items-center justify-content-center vh-100"
+    >
+      <h2 class="mb-4 text-center">Введіть вашу дату народження</h2>
+
+      <div class="mb-3 w-50">
+        <input
+          type="text"
+          id="birthInput"
+          class="form-control"
+          placeholder="ДД/ММ/РРРР"
+        />
+      </div>
+
+      <button id="submitBtn" class="btn btn-primary mb-3">Відправити</button>
+
+      <div id="messageContainer" class="w-50 text-center"></div>
+
+      <div id="myDate" class="mt-4 text-center"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"></script>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="src/js/main.js"></script>
+  </body>
+</html>
